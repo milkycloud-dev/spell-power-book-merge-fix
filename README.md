@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="Spell Power Book Merge Fix icon"></p>
 
 <h1 align="center">Spell Power Book Merge Fix</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/spell-power-book-merge-fix/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/spell-power-book-merge-fix/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/spell-power-book-merge-fix/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/spell-power-book-merge-fix" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -36,16 +37,6 @@ The mod makes the check pass for enchanted books only:
 - Spell Power Attributes 1.6 or newer for 1.21.1
 - Java 21
 
-### Installation
-
-Download `spell-power-book-merge-fix-<version>.jar` from [Releases](https://github.com/milkycloud-dev/spell-power-book-merge-fix/releases) and put it into `mods/` on the server. The anvil result is computed by the server, so players do not need the mod. It also works in single player. On start the log shows `Spell Power book merge fix loaded`.
-
-There is no configuration. Without Spell Power installed the mod does nothing.
-
-### Releases
-
-Every tag `v*` is built by GitHub Actions from this source and published in [Releases](../../releases). The build log of each release is public, so every jar can be traced to its commit.
-
 ### Known limitations
 
 - The fix targets `SpellPowerEnchanting.isAllowed` in Spell Power 1.6.x. If a later version renames that method, the mixin is skipped without an error and the old behaviour returns.
@@ -53,7 +44,8 @@ Every tag `v*` is built by GitHub Actions from this source and published in [Rel
 
 ### License
 
-Proprietary, all rights reserved. Official release binaries may be run unmodified on servers you operate. Copying, modifying or redistributing the code or the binaries requires written permission. Full terms: [LICENSE](LICENSE).
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 <a id="русский"></a>
 
@@ -79,16 +71,6 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 - Spell Power Attributes 1.6 и новее для 1.21.1
 - Java 21
 
-### Установка
-
-Скачать `spell-power-book-merge-fix-<версия>.jar` из [Releases](https://github.com/milkycloud-dev/spell-power-book-merge-fix/releases) и положить в `mods/` на сервере. Результат наковальни считает сервер, так что игрокам мод не нужен. В одиночной игре он тоже работает. При запуске в логе появится `Spell Power book merge fix loaded`.
-
-Настроек нет. Без Spell Power мод ничего не делает.
-
-### Релизы
-
-Каждый тег `v*` собирается из этих исходников в GitHub Actions и публикуется в [Releases](../../releases). Лог сборки каждого релиза открыт, так что любой jar можно сверить с его коммитом.
-
 ### Известные ограничения
 
 - Исправление нацелено на `SpellPowerEnchanting.isAllowed` в Spell Power 1.6.x. Если в новой версии метод переименуют, миксин тихо пропустится и старое поведение вернётся.
@@ -96,4 +78,4 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 
 ### Лицензия
 
-Проприетарная, все права защищены. Официальные сборки из релизов можно запускать без изменений на своих серверах. Копировать, изменять и распространять код или сборки можно только с письменного разрешения. Полный текст: [LICENSE](LICENSE).
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).
